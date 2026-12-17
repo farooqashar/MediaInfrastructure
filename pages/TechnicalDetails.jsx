@@ -26,13 +26,13 @@ export default function TechnicalDetails(props) {
 
             <Breadcrumbs aria-label="breadcrumb">
 
-            <Link color="inherit" href="/Main" onClick={handleClick}>
+            <Link color="inherit" href="/Main">
               Main Page
             </Link>
-            <Link color="inherit" href="/PublicRecord" onClick={handleClick}>
+            <Link color="inherit" href="/PublicRecord">
             Public Record
             </Link>
-            <Link color="inherit" href="/TechnicalDetails" onClick={handleClick}>
+            <Link color="inherit" href="/TechnicalDetails">
             Technical Details
             </Link>
 

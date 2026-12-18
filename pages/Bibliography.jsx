@@ -26,10 +26,10 @@ export default function Bibliography(props) {
 
             <Breadcrumbs aria-label="breadcrumb">
 
-            <Link color="inherit" href="/Main" onClick={handleClick}>
+            <Link color="inherit" href="/Main">
               Main Page
             </Link>
-            <Link color="inherit" href="/Bibliography" onClick={handleClick}>
+            <Link color="inherit" href="/Bibliography">
             Bibliography
             </Link>
 
